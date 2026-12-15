@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login &amp; Mini CMS — Futsal Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="admin-body">
+  <!-- Top Navigation / Admin Header (#EFE0B1 Cream Surface) -->
+  <header id="admin-header" class="band-cream admin-header">
+    <div class="container admin-header-inner">
+      <div class="admin-brand-wrap">
+        <span class="admin-pretitle">PORTAL KONTEN</span>
+        <h1 class="admin-brand">MINI CMS &bull; FUTSAL EXPLORER</h1>
+      </div>
+      <nav class="admin-nav">
+        <a id="back-to-site-link" href="index.html" class="nav-link">KEMBALI KE BERANDA</a>
+        <button id="logout-btn" type="button" class="btn btn-slate hidden">LOGOUT</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="admin-main" class="admin-main">
+    <!-- Section Login (Tampil jika BELUM login) -->
+    <section id="login-section" class="band-slate auth-band">
+      <div class="container auth-stage">
+        <div class="auth-bg-word" aria-hidden="true">ADMIN</div>
+        <div class="auth-card">
+          <div class="auth-card-head">
+            <span class="script-auth" aria-hidden="true">welcome back</span>
+            <h2>Login Admin</h2>
+            <p class="auth-subtitle">
+              Masuk menggunakan akun admin untuk mengelola galeri dan artikel Futsal Explorer.
+            </p>
+          </div>
+
+          <form id="login-form" class="form-stack" novalidate>
+            <div class="form-group">
+              <label for="login-email">Email Admin</label>
+              <input
+                id="login-email"
+                name="email"
+                type="email"
+                placeholder="admin@contoh.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input
+                id="login-password"
+                name="password"
+                type="password"
+                placeholder="Masukkan password"
+                required
+              />
+            </div>
+            <p id="login-error" class="form-message error hidden" role="alert"></p>
+            <button id="login-submit-btn" type="submit" class="btn btn-slate btn-full">
+              MASUK KE DASHBOARD
+            </button>
+          </form>
+
+          <p id="login-demo-hint" class="helper-note">
+            Mode dummy aktif: masukkan email apa saja yang valid dan password minimal 6 karakter untuk simulasi login.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Mini CMS (Tampil jika SUDAH login) -->
+    <section id="cms-dashboard" class="cms-dashboard hidden">
+      <!-- Top Slate Status Band -->
+      <div class="band-slate cms-hero-band">
+        <div class="container">
+          <div class="cms-hero-top">
+            <div>
+              <span class="script-cms" aria-hidden="true">manage your work</span>
+              <h2 class="cms-hero-title">Dashboard Mini CMS</h2>
+            </div>
+            <div class="trust-pill-card cms-pill">
+              <p class="trust-pill-title">RINGKASAN PORTAL</p>
+              <div class="cms-pill-metrics">
+                <div class="cms-pill-stat">
+                  <strong id="cms-total-count">03 ARTIKEL</strong>
+                  <span>TERSIMPAN</span>
+                </div>
+                <div class="cms-pill-stat">
+                  <strong>FUTSAL EXPLORER</strong>
+                  <span>TEMA AKTIF</span>
+                </div>
+                <div class="cms-pill-stat">
+                  <strong>PUBLIK &amp; ADMIN</strong>
+                  <span>STATUS SINKRON</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alternating Cream Workspace Band -->
+      <div class="band-cream cms-workspace-band">
+        <div class="container cms-grid">
+          <!-- Form Tambah Konten Baru -->
+          <div class="cms-card cms-form-card">
+            <div class="cms-card-head">
+              <span class="focus-tag focus-tag-slate">CREATE</span>
+              <h2>Tambah Konten Baru</h2>
+            </div>
+            <form id="add-content-form" class="form-stack">
+              <div class="form-group">
+                <label for="content-title">Judul</label>
+                <input
+                  id="content-title"
+                  name="title"
+                  type="text"
+                  placeholder="Contoh: Teknik Dasar Passing Futsal"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="content-category">Kategori</label>
+                <input
+                  id="content-category"
+                  name="category"
+                  type="text"
+                  placeholder="Contoh: Teknik Dasar / Peraturan / Dokumentasi"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="content-image-url">URL Gambar (Opsional)</label>
+                <input
+                  id="content-image-url"
+                  name="image_url"
+                  type="url"
+                  placeholder="https://contoh.com/gambar.jpg (kosongkan untuk gambar default)"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="content-summary">Ringkasan Singkat</label>
+                <textarea
+                  id="content-summary"
+                  name="summary"
+                  rows="2"
+                  placeholder="Ringkasan singkat yang tampil di kartu galeri"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="content-body">Isi Lengkap</label>
+                <textarea
+                  id="content-body"
+                  name="content"
+                  rows="5"
+                  placeholder="Tulis isi lengkap artikel atau dokumentasi futsal di sini"
+                  required
+                ></textarea>
+              </div>
+
+              <p id="form-feedback" class="form-message hidden" role="status"></p>
+              <button id="add-content-btn" type="submit" class="btn btn-slate btn-full">
+                SIMPAN KONTEN
+              </button>
+            </form>
+          </div>
+
+          <!-- Daftar Kelola Konten -->
+          <section id="admin-content-section" class="cms-card cms-list-card">
+            <div class="cms-card-head">
+              <span class="focus-tag focus-tag-cream">READ &amp; DELETE</span>
+              <h2>Daftar Kelola Konten</h2>
+              <p class="cms-list-subtitle">
+                Kelola atau hapus artikel dan dokumentasi yang tampil di halaman publik.
+              </p>
+            </div>
+            <div id="admin-content-list" class="admin-list" aria-live="polite">
+              <!-- Daftar item konten dimuat oleh app.js -->
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

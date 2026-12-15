@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifqi — Futsal Explorer | Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="public-main">
+    <!-- ================================================================
+         BAND 1: HERO SECTION (#EFE0B1 Warm Butter Cream)
+         ================================================================ -->
+    <section id="hero-section" class="band-cream hero-band">
+      <!-- A. Top Navigation Bar -->
+      <nav class="top-nav" aria-label="Navigasi utama">
+        <a href="#about-block" class="nav-link">TENTANG</a>
+        <a href="#focus-section" class="nav-link">FOKUS UTAMA</a>
+        <a href="#portfolio-section" class="nav-link">GALERI FUTSAL</a>
+        <a href="admin.html" class="nav-link">ADMIN</a>
+      </nav>
+
+      <!-- B. Hero Layered Composition -->
+      <div class="container hero-stage">
+        <div class="hero-title-layer">
+          <p class="hero-pretitle">FUTSAL EXPLORER &bull; RPL</p>
+          <h1 class="hero-mega-display">PORTFOLIO</h1>
+        </div>
+
+        <!-- Foreground Cutout Visual Overlapping Oversized Display Type (z-index: 3) -->
+        <div class="hero-cutout-layer" aria-hidden="true">
+          <svg
+            class="hero-cutout-svg"
+            viewBox="0 0 380 420"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <!-- Clean editorial cutout silhouette: Futsal player & code motif in palette tokens -->
+            <ellipse cx="190" cy="404" rx="135" ry="12" fill="#535E82" fill-opacity="0.16" />
+            <!-- Layered jersey / torso figure -->
+            <path
+              d="M116 402L126 238C128 212 148 194 174 194H206C232 194 252 212 254 238L264 402H116Z"
+              fill="#535E82"
+              stroke="#EFE0B1"
+              stroke-width="2"
+            />
+            <path
+              d="M150 194L190 230L230 194"
+              stroke="#E5B85C"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <!-- Jersey number / code bracket badge -->
+            <text
+              x="190"
+              y="302"
+              text-anchor="middle"
+              fill="#EFE0B1"
+              font-family="Anton, sans-serif"
+              font-size="48"
+              letter-spacing="2"
+            >
+              10
+            </text>
+            <!-- Head & cap silhouette -->
+            <circle cx="190" cy="134" r="44" fill="#3B5998" stroke="#EFE0B1" stroke-width="2" />
+            <path
+              d="M144 126C146 98 166 84 190 84C216 84 235 100 236 126H144Z"
+              fill="#535E82"
+              stroke="#EFE0B1"
+              stroke-width="2"
+            />
+            <path
+              d="M224 126H260C258 116 244 114 232 116"
+              fill="#E5B85C"
+              stroke="#535E82"
+              stroke-width="1.5"
+            />
+            <!-- Futsal ball held at side -->
+            <circle cx="272" cy="296" r="44" fill="#EFE0B1" stroke="#535E82" stroke-width="2.5" />
+            <polygon
+              points="272,272 290,285 283,306 261,306 254,285"
+              fill="#535E82"
+            />
+            <line x1="272" y1="252" x2="272" y2="272" stroke="#535E82" stroke-width="2" />
+            <line x1="290" y1="285" x2="313" y2="279" stroke="#535E82" stroke-width="2" />
+            <line x1="283" y1="306" x2="298" y2="331" stroke="#535E82" stroke-width="2" />
+            <line x1="261" y1="306" x2="246" y2="331" stroke="#535E82" stroke-width="2" />
+            <line x1="254" y1="285" x2="231" y2="279" stroke="#535E82" stroke-width="2" />
+            <!-- Laptop / code card detail -->
+            <rect
+              x="76"
+              y="264"
+              width="76"
+              height="52"
+              rx="8"
+              fill="#E5B85C"
+              stroke="#535E82"
+              stroke-width="2"
+            />
+            <text
+              x="114"
+              y="296"
+              text-anchor="middle"
+              fill="#535E82"
+              font-family="Plus Jakarta Sans, sans-serif"
+              font-size="18"
+              font-weight="800"
+            >
+              &lt;/&gt;
+            </text>
+          </svg>
+        </div>
+
+        <!-- Bottom Hero Row (Anchored Left & Right) -->
+        <div class="hero-bottom-row">
+          <p class="hero-tagline">
+            Siswa kelas 10 RPL yang membangun website interaktif serta mengeksplorasi dunia futsal.
+          </p>
+
+          <div id="social-links" class="social-icon-row">
+            <a
+              id="social-github"
+              class="social-icon-link"
+              href="https://github.com/rifqi-prd"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub rifqi-prd"
+              title="GitHub: rifqi-prd"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+              </svg>
+            </a>
+
+            <a
+              id="social-email"
+              class="social-icon-link"
+              href="mailto:rifqipradipta@gmail.com"
+              aria-label="Email rifqipradipta@gmail.com"
+              title="Email: rifqipradipta@gmail.com"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+            </a>
+
+            <button
+              id="social-handle-btn"
+              type="button"
+              class="social-handle-pill"
+              data-handle="prd1p74"
+              title="Salin handle @prd1p74"
+            >
+              @prd1p74
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BAND 2: ABOUT & 3 FOKUS UTAMA (#535E82 Muted Slate Denim Blue)
+         ================================================================ -->
+    <section id="focus-section" class="band-slate about-band">
+      <div class="container">
+        <!-- C. About Asymmetric Split (52% Left / 48% Right) -->
+        <div id="about-block" class="about-split">
+          <div class="about-left">
+            <h2 id="owner-name" class="about-heading">Halo, saya Rifqi</h2>
+            <p id="owner-role" class="about-role-label">Siswa RPL &amp; Web Developer Pemula</p>
+            <p id="owner-intro" class="about-bio">
+              Halo perkenalkan nama saya Rifqi, siswa kelas 10 RPL yang sedang belajar membuat website dan tertarik dengan dunia teknologi serta olahraga futsal.
+            </p>
+            <p class="about-bio about-bio-muted">
+              Website ini berisi kumpulan proyek coding, minat, dan perjalanan saya dalam mengembangkan kemampuan secara mandiri selama menempuh pendidikan di SMK.
+            </p>
+
+            <!-- 3-Column Key Metrics Row -->
+            <div class="metrics-row">
+              <div class="metric-item">
+                <span class="metric-number">10</span>
+                <span class="metric-label">KELAS<br />JURUSAN RPL</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">3 THN</span>
+                <span class="metric-label">TARGET<br />BELAJAR SMK</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">FUTSAL</span>
+                <span class="metric-label">HOBI &amp;<br />SPORTIVITAS</span>
+              </div>
+            </div>
+
+            <!-- "Minat & Stack" Cream Pill Card -->
+            <div class="trust-pill-card">
+              <p class="trust-pill-title">TOPIK &amp; EKSPLORASI UTAMA</p>
+              <div class="trust-pill-items">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JAVASCRIPT</span>
+                <span>DATABASE</span>
+                <span>FUTSAL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Portrait / Editorial Frame + Handwritten Script Overlay -->
+          <div class="about-right">
+            <div class="portrait-frame">
+              <div class="portrait-visual">
+                <svg
+                  class="portrait-court-svg"
+                  viewBox="0 0 360 450"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <rect width="360" height="450" fill="#3B5998" />
+                  <rect x="24" y="24" width="312" height="402" rx="8" stroke="#EFE0B1" stroke-width="1.5" />
+                  <line x1="24" y1="225" x2="336" y2="225" stroke="#EFE0B1" stroke-width="1.5" />
+                  <circle cx="180" cy="225" r="56" stroke="#EFE0B1" stroke-width="1.5" />
+                  <circle cx="180" cy="225" r="8" fill="#E5B85C" />
+                  <rect x="104" y="24" width="152" height="68" stroke="#EFE0B1" stroke-width="1.5" />
+                  <rect x="104" y="358" width="152" height="68" stroke="#EFE0B1" stroke-width="1.5" />
+                  <text
+                    x="180"
+                    y="156"
+                    text-anchor="middle"
+                    fill="#EFE0B1"
+                    font-family="Anton, sans-serif"
+                    font-size="44"
+                    letter-spacing="2"
+                  >
+                    RIFQI
+                  </text>
+                  <text
+                    x="180"
+                    y="314"
+                    text-anchor="middle"
+                    fill="#E5B85C"
+                    font-family="Plus Jakarta Sans, sans-serif"
+                    font-size="15"
+                    font-weight="700"
+                    letter-spacing="2"
+                  >
+                    FUTSAL EXPLORER
+                  </text>
+                </svg>
+              </div>
+            </div>
+            <span class="script-overlay" aria-hidden="true">get to know me</span>
+          </div>
+        </div>
+
+        <!-- 3 Fokus Utama Cards -->
+        <div class="focus-block">
+          <div class="focus-header">
+            <h2 id="focus-heading" class="focus-title">3 FOKUS UTAMA</h2>
+            <p class="focus-subtitle">Pilar pengembangan diri di dunia pemrograman dan futsal.</p>
+          </div>
+          <div id="focus-grid" class="focus-cards-grid">
+            <article id="focus-card-1" class="focus-card">
+              <span class="focus-tag">01 / WEB DEVELOPMENT</span>
+              <h3>Web Development</h3>
+              <p>
+                Saya tertarik mempelajari HTML, CSS, JavaScript, dan database. Saya ingin mengembangkan kemampuan membuat website yang menarik, interaktif, dan mudah digunakan.
+              </p>
+            </article>
+            <article id="focus-card-2" class="focus-card">
+              <span class="focus-tag">02 / HOBI &amp; TIM</span>
+              <h3>Futsal &amp; Sportivitas</h3>
+              <p>
+                Saya memiliki hobi bermain futsal karena olahraga ini menyenangkan dan melatih kerja sama tim, kedisiplinan, serta sportivitas. Saya juga ingin terus meningkatkan kemampuan bermain futsal.
+              </p>
+            </article>
+            <article id="focus-card-3" class="focus-card">
+              <span class="focus-tag">03 / TARGET SMK</span>
+              <h3>Target Belajar</h3>
+              <p>
+                Saya ingin mempelajari hal-hal baru, meningkatkan kemampuan coding, belajar mandiri, dan mengembangkan keterampilan selama 3 tahun di SMK.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BAND 3: CONTENT NICHES / GALERI FUTSAL (#EFE0B1 Warm Butter Cream)
+         ================================================================ -->
+    <section id="portfolio-section" class="band-cream niches-band">
+      <div class="container">
+        <div class="niches-header">
+          <h2 id="portfolio-heading" class="niches-mega-display">FUTSAL EXPLORER</h2>
+          <div class="niches-overlap-badge" aria-hidden="true">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="44" cy="44" r="40" fill="#E5B85C" stroke="#535E82" stroke-width="2" />
+              <polygon points="44,22 61,34 55,54 33,54 27,34" fill="#535E82" />
+              <line x1="44" y1="4" x2="44" y2="22" stroke="#535E82" stroke-width="2" />
+              <line x1="61" y1="34" x2="82" y2="29" stroke="#535E82" stroke-width="2" />
+              <line x1="55" y1="54" x2="68" y2="76" stroke="#535E82" stroke-width="2" />
+              <line x1="33" y1="54" x2="20" y2="76" stroke="#535E82" stroke-width="2" />
+              <line x1="27" y1="34" x2="6" y2="29" stroke="#535E82" stroke-width="2" />
+            </svg>
+          </div>
+          <p id="portfolio-subtitle" class="niches-subtitle">
+            Galeri Dunia Futsal &mdash; informasi peraturan permainan, teknik dasar, manfaat olahraga, serta dokumentasi dan pengalaman bermain futsal.
+          </p>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid" aria-live="polite">
+          <!-- Kartu karya dimuat secara dinamis oleh app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BAND 4: CLOSING MOTTO & FOOTER (#535E82 Muted Slate Denim Blue)
+         ================================================================ -->
+    <section id="closing-section" class="band-slate closing-band">
+      <div class="container closing-container">
+        <span class="script-closing" aria-hidden="true">keep moving forward</span>
+        <blockquote id="closing-motto" class="motto-quote">
+          &ldquo;Jangan takut memulai dari nol, terus eksplorasi, belajar dari kesalahan, dan jangan berhenti sebelum mencapai tujuan.&rdquo;
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer id="main-footer" class="band-slate footer-band">
+    <div class="container footer-inner">
+      <div class="footer-brand-info">
+        <p id="footer-copyright" class="footer-copyright">&copy; 2026 Rifqi &mdash; Futsal Explorer</p>
+        <p class="footer-contact-inline">
+          <a href="https://github.com/rifqi-prd" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>&bull;</span>
+          <a href="mailto:rifqipradipta@gmail.com">rifqipradipta@gmail.com</a>
+          <span>&bull;</span>
+          <span>@prd1p74</span>
+        </p>
+      </div>
+      <a id="admin-login-link" href="admin.html" class="btn btn-cream">ADMIN LOGIN</a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Karya -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="modal-dialog" class="modal-dialog">
+      <div class="modal-header-bar">
+        <span id="modal-category" class="category-badge">Kategori</span>
+        <button id="modal-close-btn" type="button" class="modal-close-btn" aria-label="Tutup modal">&times;</button>
+      </div>
+      <div class="modal-image-wrap">
+        <img
+          id="modal-image"
+          class="modal-image"
+          src="https://placehold.co/600x400"
+          alt="Gambar karya"
+        />
+      </div>
+      <div class="modal-body">
+        <p id="modal-date" class="modal-date"></p>
+        <h3 id="modal-title">Judul Karya</h3>
+        <div id="modal-content" class="modal-content-text"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
